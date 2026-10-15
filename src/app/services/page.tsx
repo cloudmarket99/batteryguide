@@ -15,7 +15,7 @@ export default function ServicesPage() {
         <Btn href="/services/industrial-battery" variant="light">산업용 배터리</Btn><Btn href="/contact" variant="ghost">상담 요청</Btn>
       </PageHero>
       <section className="container-dna py-14">
-        <SectionTitle em="서비스" sub="필요한 배터리를, 필요한 일정에 맞춰 공급합니다.">단심의</SectionTitle>
+        <SectionTitle em="서비스" sub="필요한 배터리를, 필요한 일정에 맞춰 공급합니다.">밧데리몬스터MAX의</SectionTitle>
         <div className="grid gap-6 md:grid-cols-3">
           {SERVICES.map((s) => (
             <Link key={s.slug} href={`/services/${s.slug}`}>

@@ -26,10 +26,10 @@ export default function Organization() {
   };
   return (
     <>
-      <PageHero eyebrow="DANSUIM ORGANIZATION" tone="navy" title="서로 다른 전문성, 하나의 결과." image={IMG.about} crumbs={[{ label: "회사소개", href: "/about" }, { label: "조직도" }]}
+      <PageHero eyebrow="BATTERY MONSTER ORGANIZATION" tone="navy" title="서로 다른 전문성, 하나의 결과." image={IMG.about} crumbs={[{ label: "회사소개", href: "/about" }, { label: "조직도" }]}
         desc="역할을 나누고 결과를 연결하며 함께 일하는 조직입니다. 부서를 선택하면 담당 업무를 확인할 수 있습니다." />
       <section className="container-dna py-14">
-        <SectionTitle em="조직도">단심</SectionTitle>
+        <SectionTitle em="조직도">밧데리몬스터MAX</SectionTitle>
         <ul className="space-y-4">{roots.map((r) => <Node key={r.slug} slug={r.slug} depth={0} />)}</ul>
         <div className="mt-12 grid gap-4 md:grid-cols-3">{DEPTS.filter((d) => d.parent === "management" || d.parent === "it").map((d) => (
           <Link key={d.slug} href={`/organization/${d.slug}`}><Card className="h-full p-6 transition hover:-translate-y-1"><p className="text-xs font-bold text-brand">{d.code}</p><p className="mt-1 text-lg font-extrabold">{d.name}</p><p className="mt-2 text-sm leading-6 text-ink-soft">{d.desc}</p></Card></Link>))}</div>

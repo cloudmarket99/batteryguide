@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Phone, Search, ExternalLink } from "lucide-react";
+import { Phone, Search } from "lucide-react";
 import { SITE, NAV } from "@/lib/site";
 import { MobileMenu } from "./mobile-menu";
 
@@ -8,13 +8,13 @@ export function TopBar() {
   return (
     <div className="hidden border-b border-line bg-white text-[12px] text-ink-soft md:block">
       <div className="container-dna flex h-9 items-center justify-end gap-4">
-        <Link href="/about" className="hover:text-brand">단심소개</Link>
+        <Link href="/about" className="hover:text-brand">밧데리몬스터MAX소개</Link>
         <Link href="/organization" className="hover:text-brand">조직도</Link>
         <Link href="/contact" className="hover:text-brand">문의</Link>
         <Link href="/search" className="inline-flex items-center gap-1 hover:text-brand"><Search size={13} />통합검색</Link>
-        <a href={SITE.shop} target="_blank" rel="noreferrer" className="inline-flex h-6 items-center gap-1 rounded-full bg-brand px-3 font-bold text-white hover:bg-brand-deep">
-          단심 쇼핑몰 <ExternalLink size={11} />
-        </a>
+        <Link href="/contact" className="inline-flex h-6 items-center gap-1 rounded-full bg-brand px-3 font-bold text-white hover:bg-brand-deep">
+          도매·창업 문의
+        </Link>
       </div>
     </div>
   );
@@ -24,9 +24,9 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-white/95 backdrop-blur">
       <div className="container-dna relative flex h-[72px] items-center justify-between">
-        <Link href="/" className="flex items-center gap-2" aria-label="단심 홈">
-          <Image src={SITE.logo} alt="단심" width={40} height={40} className="size-10 rounded-lg object-contain" priority />
-          <span className="text-xl font-extrabold tracking-tight">단심 <span className="text-[10px] font-bold tracking-[0.2em] text-ink-soft">DANSUIM</span></span>
+        <Link href="/" className="flex items-center gap-2" aria-label="밧데리몬스터MAX 홈">
+          <Image src={SITE.logo} alt="밧데리몬스터MAX" width={40} height={40} className="size-10 rounded-lg object-contain" priority />
+          <span className="text-xl font-extrabold tracking-tight">밧데리몬스터MAX <span className="text-[10px] font-bold tracking-[0.2em] text-ink-soft">BATTERY MONSTER MAX</span></span>
         </Link>
         <nav className="hidden items-center gap-1 lg:flex" aria-label="주 메뉴">
           {NAV.map((n) => (
@@ -68,11 +68,13 @@ export function Footer() {
           <Link href="/search">통합검색</Link>
         </div>
         <address className="mt-6 text-[13px] not-italic leading-7 text-white/70">
-          {SITE.corp} · 대표 {SITE.ceo} · {SITE.address}<br />
-          고객센터 {SITE.phone} · {SITE.email}<br />
-          사업자등록번호 {SITE.bizNo} · 법인등록번호 {SITE.corpNo}
+          {SITE.corp} 본사 : {SITE.address}<br />
+          온라인 사업부 : {SITE.addressOnline}<br />
+          배터리 도매 &amp; 창업문의 : {SITE.contactPerson} | TEL : {SITE.phone} | FAX : {SITE.fax} | E-mail : {SITE.email}<br />
+          {SITE.permit}<br />
+          {SITE.docNo}
         </address>
-        <p className="mt-6 text-xs text-white/50">COPYRIGHT © 2026 DANSUIM. ALL RIGHTS RESERVED.</p>
+        <p className="mt-6 text-xs text-white/50">COPYRIGHT © 2026 BATTERY MONSTER MAX. ALL RIGHTS RESERVED.</p>
       </div>
     </footer>
   );

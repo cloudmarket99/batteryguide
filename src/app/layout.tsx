@@ -10,9 +10,9 @@ const noto = Noto_Sans_KR({
 });
 
 export const metadata: Metadata = {
-  title: { default: "단심 | 산업용 배터리 설치·차량용 배터리 전문기업", template: "%s | 단심" },
+  title: { default: "밧데리몬스터MAX | 산업용 배터리 설치·차량용 배터리 전문기업", template: "%s | 밧데리몬스터MAX" },
   description:
-    "단심(주식회사 단심)은 차량용 배터리, 산업용 배터리 설치와 UPS 배터리의 정품 공급·교체·정기 관리를 지원하는 배터리 전문기업입니다.",
+    "밧데리몬스터MAX(주식회사 밧데리몬스터MAX)은 차량용 배터리, 산업용 배터리 설치와 UPS 배터리의 정품 공급·교체·정기 관리를 지원하는 배터리 전문기업입니다.",
   icons: { icon: "/sites/dansuim/icon.png", apple: "/sites/dansuim/apple-icon.png" },
 };
 

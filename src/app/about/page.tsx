@@ -1,7 +1,7 @@
 import Image from "next/image";
 import type { Metadata } from "next";
 import { PageHero, Btn, SectionTitle, Card } from "@/components/sites/dansuim/ui";
-import { BRANDS } from "@/lib/site";
+import { BRANDS, SITE } from "@/lib/site";
 import { IMG } from "@/lib/data";
 
 export const metadata: Metadata = { title: "회사소개" };
@@ -10,21 +10,22 @@ export default function About() {
   return (
     <>
       <PageHero eyebrow="자동차·산업용·UPS 배터리 전문" title={<>원칙을 지키는 결단,<br />결과로 증명하는 회사입니다.</>} image={IMG.about} crumbs={[{ label: "회사소개" }]}
-        desc="(주)단심은 경기도 용인을 거점으로 기업과 기관의 배터리 운영을 지원합니다. 필요한 순간에 정확한 판단과 책임 있는 실행으로 오래 신뢰할 수 있는 거래를 만들어갑니다.">
+        desc="밧데리몬스터MAX는 경기도 김포를 본사로 UPS, 비상발전기, 통신장비, 신재생에너지 ESS 등 산업용 축전지의 설치와 교체, 폐배터리 수집·운반까지 지원합니다.">
         <Btn href="/contact" variant="light">상담 요청</Btn>
       </PageHero>
       <section className="container-dna grid gap-5 py-12 md:grid-cols-3">
-        {[["Yongin", "경기 용인 기반"], ["B2B", "법인·기관 중심"], ["Trust", "장기 신뢰 지향"]].map(([a, b]) => (
+        {[["Gimpo", "경기 김포 본사"], ["B2B", "법인·기관 중심"], ["Trust", "장기 신뢰 지향"]].map(([a, b]) => (
           <Card key={a} className="p-7 text-center"><p className="text-3xl font-black text-brand">{a}</p><p className="mt-1 font-bold text-ink-soft">{b}</p></Card>
         ))}
-        <div className="relative aspect-[16/7] overflow-hidden rounded-[36px] md:col-span-3"><Image src="/sites/dansuim/about-site.jpeg" alt="용인 사업장 전경" fill sizes="1200px" className="object-cover" /></div>
+        <div className="relative aspect-[16/7] overflow-hidden rounded-[36px] md:col-span-3"><Image src="/sites/dansuim/about-site.jpeg" alt="밧데리몬스터MAX 사업장" fill sizes="1200px" className="object-cover" /></div>
       </section>
       <section className="bg-tint py-14"><div className="container-dna grid items-center gap-10 lg:grid-cols-[320px_1fr]">
-        <div className="grid aspect-square place-items-center rounded-[48px] bg-gradient-to-br from-[#e5322d] to-[#7a4fe0] text-white shadow-[var(--dna-shadow-float)]"><div className="text-center"><p className="text-8xl font-black">丹心</p><p className="mt-2 tracking-[0.3em]">DANSUIM · 단심</p></div></div>
-        <div><p className="text-sm font-bold text-brand">단심 이름의 뜻</p>
-          <h2 className="mt-2 text-3xl font-extrabold">단심(丹心), 변하지 않는 참된 마음.</h2>
-          <p className="mt-4 leading-8 text-ink-soft">단심은 ‘붉을 단(丹)’과 ‘마음 심(心)’이 만난 이름으로, 거짓 없이 한결같은 참된 마음을 뜻합니다. 주식회사 단심은 이 이름의 의미를 고객과 현장을 대하는 기준으로 삼았습니다.</p>
-          <div className="mt-6 grid gap-4 sm:grid-cols-3">{[["정직한 안내", "제품 규격과 현장 조건을 확인한 뒤 필요한 범위와 판단 기준을 분명하게 설명합니다."], ["책임 있는 실행", "정품 공급부터 납품, 설치, 교체와 사후관리까지 약속한 과정을 이어갑니다."], ["한결같은 관계", "한 번의 거래보다 고객의 배터리 운영을 오래 함께 관리하는 신뢰를 중요하게 생각합니다."]].map(([t, d], i) => (
+        <div className="grid aspect-square place-items-center rounded-[48px] bg-gradient-to-br from-[#e5322d] to-[#7a4fe0] text-white shadow-[var(--dna-shadow-float)]"><div className="text-center"><p className="text-6xl font-black">MAX</p><p className="mt-2 text-sm tracking-[0.3em]">BATTERY MONSTER</p></div></div>
+        <div><p className="text-sm font-bold text-brand">밧데리몬스터 산업용 배터리 솔루션</p>
+          <h2 className="mt-2 text-3xl font-extrabold">정전과 비상 상황에도 전력이 끊기지 않게.</h2>
+          <p className="mt-4 leading-8 text-ink-soft">리튬·연축전지 등 규격에 맞는 정품 배터리를 사용해 정전 및 비상 상황 시 전력 공급을 안정적으로 유지합니다. 수명이 다한 폐배터리는 자원순환법 및 환경법 제반 규정을 준수하여 안전하게 수집·운반하고 적법하게 처리합니다.</p>
+          <p className="mt-3 rounded-2xl bg-white p-4 text-sm font-medium ring-1 ring-line">{SITE.permit}</p>
+          <div className="mt-6 grid gap-4 sm:grid-cols-3">{[["산업용 축전지 설치", "UPS, 비상발전기, 통신장비, 신재생에너지 ESS 등 현장에 맞는 정품 축전지를 설치하고 교체합니다."], ["폐배터리 수집·운반", "허가를 보유한 수집·운반으로 폐배터리를 안전하게 반출하고 적법 처리합니다."], ["안전수칙 준수", "전문 자격과 인허가를 보유한 엔지니어가 작업 전 안전수칙과 시방서를 준수합니다."]].map(([t, d], i) => (
             <Card key={t} className="p-5"><p className="font-black text-brand/30">0{i + 1}</p><p className="mt-1 font-extrabold">{t}</p><p className="mt-2 text-[13px] leading-6 text-ink-soft">{d}</p></Card>))}</div></div>
       </div></section>
       <section className="container-dna py-14"><SectionTitle em="운영" sub="배터리 업무는 제품 가격만으로 판단하기 어렵습니다. 사용 환경, 설치 난이도, 유지보수 가능성을 함께 검토합니다.">납품, 설치, 사후관리까지 하나의 흐름으로</SectionTitle>
