@@ -7,7 +7,7 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: "Geist", "Geist Fallback", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-noto), "Noto Sans KR", "Malgun Gothic", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "Geist Mono", "Geist Mono Fallback", ui-monospace, monospace;
   --font-heading: var(--font-sans);
   --color-sidebar-ring: var(--sidebar-ring);
@@ -116,6 +116,33 @@
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.556 0 0);
 }
+
+/* ───────── Dansuim Design DNA (portal style) ───────── */
+@theme inline {
+  --color-ink: #151a26;
+  --color-ink-soft: #5b6475;
+  --color-line: #e6eaf2;
+  --color-tint: #f3f6fb;
+  --color-brand: #1f5fe0;
+  --color-brand-deep: #1546b0;
+  --color-violet: #6a3fc4;
+  --color-teal: #1fa59b;
+  --color-green: #1b8a66;
+  --color-red: #e5322d;
+  --color-navy: #0a1836;
+  --color-navy-2: #12254d;
+  --radius-card: 28px;
+  --radius-panel: 40px;
+}
+:root {
+  --dna-gradient-search: linear-gradient(90deg, #e5322d, #7a4fe0 55%, #2f6bff);
+  --dna-shadow-card: 0 10px 30px -12px rgba(21, 40, 90, 0.22);
+  --dna-shadow-float: 0 24px 60px -24px rgba(21, 40, 90, 0.35);
+}
+.container-dna { width: 100%; max-width: 1200px; margin-inline: auto; padding-inline: 20px; }
+.scroll-hide { scrollbar-width: none; }
+.scroll-hide::-webkit-scrollbar { display: none; }
+.search-ring { background: linear-gradient(#fff,#fff) padding-box, var(--dna-gradient-search) border-box; border: 2px solid transparent; }
 
 @layer base {
   * {
