@@ -153,11 +153,11 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 7. 내 마음이, 밧데리몬스터MAX (navy) */}
+      {/* 7. 업체 설치 후기 (navy) */}
       <section className="bg-navy py-16 text-white">
         <div className="container-dna grid gap-10 lg:grid-cols-[1.4fr_1fr]">
           <div>
-            <h2 className="text-2xl font-extrabold">내 마음이, 밧데리몬스터MAX <span className="text-red">♡</span></h2>
+            <h2 className="text-2xl font-extrabold">업체 설치 후기 <span className="text-red">♡</span></h2>
             <div className="mt-7 grid gap-5 sm:grid-cols-3">
               {recent.slice(0, 3).map((g) => (
                 <Link key={g.slug} href={`/install-gallery/${g.slug}`} className="group">
@@ -171,7 +171,7 @@ export default function Home() {
             </div>
           </div>
           <div className="flex flex-col justify-center text-center">
-            <p className="text-xl font-extrabold">너에게 감, 밧데리몬스터MAX</p>
+            <p className="text-xl font-extrabold">서비스안내</p>
             <p className="text-sm text-white/60">밧데리몬스터MAX 바로가기</p>
             <div className="mt-6 grid grid-cols-3 gap-3 text-[12px] text-white/80">
               {[{ l: "서비스 안내", i: Newspaper, h: "/services" }, { l: "조직도", i: Users, h: "/organization" }, { l: "도매·창업", i: Handshake, h: "/contact" }].map(({ l, i: I, h }) => (
