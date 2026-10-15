@@ -11,6 +11,6 @@ const SEC = [
   ["제4조 (면책)", "사이트의 정보는 일반 안내용이며, 실제 견적과 작업 범위는 현장 확인 후 계약으로 확정됩니다."],
 ];
 export default function Terms() {
-  return (<><PageHero title="이용약관" crumbs={[{ label: "이용약관" }]} tone="navy" desc="단심 웹사이트 이용에 관한 기본 사항입니다." />
+  return (<><PageHero title="이용약관" crumbs={[{ label: "이용약관" }]} tone="navy" desc="밧데리몬스터MAX 웹사이트 이용에 관한 기본 사항입니다." />
     <section className="container-dna max-w-3xl space-y-8 py-14">{SEC.map(([t, d]) => (<div key={t}><h2 className="text-xl font-extrabold">{t}</h2><p className="mt-2 leading-8 text-ink-soft">{d}</p></div>))}</section></>);
 }

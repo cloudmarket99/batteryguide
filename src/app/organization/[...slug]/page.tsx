@@ -24,7 +24,7 @@ export default async function Dept({ params }: { params: Promise<{ slug: string[
   const tone = d.code.startsWith("IT") ? "violet" : d.code === "CEO" ? "navy" : "brand";
   return (
     <>
-      <PageHero eyebrow={`${d.code} / DANSUIM ORGANIZATION`} tone={tone} title={d.name} desc={d.desc}
+      <PageHero eyebrow={`${d.code} / BATTERY MONSTER ORGANIZATION`} tone={tone} title={d.name} desc={d.desc}
         crumbs={[{ label: "조직도", href: "/organization" }, ...trail.map((t, i) => ({ label: t.name, href: i < trail.length - 1 ? `/organization/${t.slug}` : undefined }))]} />
       <section className="container-dna py-14">
         <SectionTitle em="업무">주요 담당</SectionTitle>

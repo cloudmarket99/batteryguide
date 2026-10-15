@@ -30,7 +30,7 @@ export default function Home() {
       { tag: "서비스", title: "법인·기관 납품 관리와 교체 이력 관리", date: "상시", href: "/about" },
     ]},
     { key: "o", label: "조직·채용", items: [
-      { tag: "조직", title: "단심 조직도 — 경영·전산 부서 업무 안내", date: "상시", href: "/organization" },
+      { tag: "조직", title: "밧데리몬스터MAX 조직도 — 경영·전산 부서 업무 안내", date: "상시", href: "/organization" },
       { tag: "조직", title: "기술·현장운영부서 업무 소개", date: "상시", href: "/organization/field-operations" },
       { tag: "조직", title: "프론트엔드부서 업무 소개", date: "상시", href: "/organization/frontend" },
       { tag: "문의", title: "협업·납품 문의는 고객센터로 연락 주세요", date: "상시", href: "/contact" },
@@ -79,10 +79,10 @@ export default function Home() {
             { eyebrow: "Vehicle Battery", title: "법인 차량 교체 주기,\n이력으로 관리", sub: "차량용 배터리 출장 교체 상담", href: "/services/car-battery", cls: "bg-gradient-to-br from-[#1fa59b] to-[#127a8a]", img: IMG.car },
           ]} />
           <div className="relative overflow-hidden rounded-[40px] bg-white p-8 shadow-[var(--dna-shadow-float)] ring-1 ring-line">
-            <p className="text-[12px] leading-5 text-ink-soft">고객과 현장을 먼저 생각하는<br />배터리 파트너가 되겠습니다.</p>
-            <p className="mt-3 text-2xl font-extrabold">대표 <span className="text-brand">{SITE.ceo}</span>입니다.</p>
-            <ul className="mt-4 space-y-1 text-[13px] text-ink-soft"><li>· 단심(丹心) — 변하지 않는 참된 마음</li><li>· 정직한 안내, 책임 있는 실행</li></ul>
-            <Image src="/sites/dansuim/organization/ceo.webp" alt="단심 대표" width={260} height={260} className="absolute -bottom-2 right-2 h-[230px] w-auto object-contain" />
+            <p className="text-[12px] leading-5 text-ink-soft">UPS·ESS·통신장비 배터리를<br />안전하게 설치하고 교체합니다.</p>
+            <p className="mt-3 text-2xl font-extrabold">도매·창업 문의 <span className="text-brand">{SITE.contactPerson}</span>입니다.</p>
+            <ul className="mt-4 space-y-1 text-[13px] text-ink-soft"><li>· 산업용 축전지 설치·교체</li><li>· 폐배터리 수집·운반 및 적법 처리</li></ul>
+            <Image src={IMG.main} alt="밧데리몬스터MAX 현장" width={260} height={260} className="absolute bottom-16 right-5 h-[150px] w-[120px] rounded-2xl object-cover" />
             <div className="absolute inset-x-0 bottom-0 grid grid-cols-4 gap-1 bg-white/90 px-4 py-3 text-center text-[12px] font-bold backdrop-blur">
               {[{ l: "회사소개", h: "/about", i: Building2 }, { l: "조직도", h: "/organization", i: Users }, { l: "문의", h: "/contact", i: Mail }, { l: "오시는길", h: "/contact", i: MapPin }].map(({ l, h, i: I }) => (
                 <Link key={l} href={h} className="flex flex-col items-center gap-1 hover:text-brand"><I size={16} />{l}</Link>
@@ -130,13 +130,13 @@ export default function Home() {
         <div className="container-dna"><ServiceTabs tabs={svcTabs} icons={svcIcons} /></div>
       </section>
 
-      {/* 6. 단심과 소통해요 */}
+      {/* 6. 밧데리몬스터MAX과 소통해요 */}
       <section className="overflow-hidden pb-20">
         <div className="container-dna grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
-            <h2 className="text-2xl font-extrabold md:text-[28px]">단심과 <span className="text-brand">소통해요.</span></h2>
+            <h2 className="text-2xl font-extrabold md:text-[28px]">밧데리몬스터MAX과 <span className="text-brand">소통해요.</span></h2>
             <div className="mt-7 grid grid-cols-2 gap-4 md:grid-cols-4">
-              {[{ t: "단심 공식 채널 안내", i: IMG.main }, { t: "UPS 배터리 교체 현장", i: landingImage(2) }, { t: "법인 납품 관리 소식", i: IMG.b2b }, { t: "설치 영상 · 현장 기록", i: landingImage(5) }].map((c, k) => (
+              {[{ t: "밧데리몬스터MAX 공식 채널 안내", i: IMG.main }, { t: "UPS 배터리 교체 현장", i: landingImage(2) }, { t: "법인 납품 관리 소식", i: IMG.b2b }, { t: "설치 영상 · 현장 기록", i: landingImage(5) }].map((c, k) => (
                 <div key={c.t}>
                   <div className="relative aspect-square overflow-hidden rounded-2xl"><Image src={c.i} alt={c.t} fill sizes="200px" className="object-cover" /><span className="absolute left-2 top-2 grid size-7 place-items-center rounded-full bg-white text-[11px] font-extrabold text-brand shadow">{["공", "블", "F", "▶"][k]}</span></div>
                   <p className="mt-2 text-[12px] leading-5 text-ink-soft">{c.t}</p>
@@ -145,19 +145,19 @@ export default function Home() {
             </div>
           </div>
           <Link href="/practical-info" className="relative block aspect-[4/5] max-w-[420px] justify-self-end overflow-hidden rounded-[48px] shadow-[var(--dna-shadow-float)]">
-            <Image src={IMG.industrial} alt="단심 소식지" fill sizes="420px" className="object-cover" />
+            <Image src={IMG.industrial} alt="밧데리몬스터MAX 소식지" fill sizes="420px" className="object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-navy/80 via-transparent to-transparent" />
             <div className="absolute right-5 top-4 text-right text-white"><p className="text-sm font-bold">2026</p><p className="text-xs opacity-80">No. 287</p></div>
-            <div className="absolute inset-x-6 bottom-8 text-white"><p className="text-[56px] font-black leading-none">10<span className="text-2xl">월</span></p><p className="mt-2 text-lg font-extrabold">단심소식지</p><p className="text-xs opacity-80">현장 기록과 배터리 실용 정보</p></div>
+            <div className="absolute inset-x-6 bottom-8 text-white"><p className="text-[56px] font-black leading-none">10<span className="text-2xl">월</span></p><p className="mt-2 text-lg font-extrabold">밧데리몬스터MAX소식지</p><p className="text-xs opacity-80">현장 기록과 배터리 실용 정보</p></div>
           </Link>
         </div>
       </section>
 
-      {/* 7. 내 마음이, 단심 (navy) */}
+      {/* 7. 내 마음이, 밧데리몬스터MAX (navy) */}
       <section className="bg-navy py-16 text-white">
         <div className="container-dna grid gap-10 lg:grid-cols-[1.4fr_1fr]">
           <div>
-            <h2 className="text-2xl font-extrabold">내 마음이, 단심 <span className="text-red">♡</span></h2>
+            <h2 className="text-2xl font-extrabold">내 마음이, 밧데리몬스터MAX <span className="text-red">♡</span></h2>
             <div className="mt-7 grid gap-5 sm:grid-cols-3">
               {recent.slice(0, 3).map((g) => (
                 <Link key={g.slug} href={`/install-gallery/${g.slug}`} className="group">
@@ -171,10 +171,10 @@ export default function Home() {
             </div>
           </div>
           <div className="flex flex-col justify-center text-center">
-            <p className="text-xl font-extrabold">너에게 감, 단심</p>
-            <p className="text-sm text-white/60">단심 바로가기</p>
+            <p className="text-xl font-extrabold">너에게 감, 밧데리몬스터MAX</p>
+            <p className="text-sm text-white/60">밧데리몬스터MAX 바로가기</p>
             <div className="mt-6 grid grid-cols-3 gap-3 text-[12px] text-white/80">
-              {[{ l: "서비스 안내", i: Newspaper, h: "/services" }, { l: "조직도", i: Users, h: "/organization" }, { l: "쇼핑몰", i: Handshake, h: SITE.shop }].map(({ l, i: I, h }) => (
+              {[{ l: "서비스 안내", i: Newspaper, h: "/services" }, { l: "조직도", i: Users, h: "/organization" }, { l: "도매·창업", i: Handshake, h: "/contact" }].map(({ l, i: I, h }) => (
                 <a key={l} href={h} className="flex flex-col items-center gap-2 rounded-2xl p-3 hover:bg-white/10"><I size={26} />{l}</a>
               ))}
             </div>

@@ -44,7 +44,7 @@ export default async function Case({ params }: { params: Promise<{ slug: string 
           <Card key={p} className="overflow-hidden"><div className="relative aspect-[4/3]"><Image src={proImage(idx * 3 + i + 7)} alt={p} fill sizes="300px" className="object-cover" /></div>
             <div className="p-4"><p className="text-xs font-bold text-brand">STEP {i + 1}</p><p className="font-extrabold">{p}</p></div></Card>))}</div>
         <ol className="mt-6 flex flex-wrap gap-2">{steps.map((s, i) => <li key={s} className="rounded-full bg-tint px-3.5 py-1.5 text-sm font-medium"><b className="text-brand">{i + 1}</b> {s}</li>)}</ol>
-        <p className="mt-3 text-xs text-ink-soft">※ 본 사이트의 사진은 단심 제공 현장 이미지 세트에서 구성한 예시 이미지이며, 원본 현장 사진과 다를 수 있습니다.</p></section>
+        <p className="mt-3 text-xs text-ink-soft">※ 본 사이트의 사진은 밧데리몬스터MAX 제공 현장 이미지 세트에서 구성한 예시 이미지이며, 원본 현장 사진과 다를 수 있습니다.</p></section>
       <section className="mt-12 rounded-[32px] bg-navy p-8 text-white"><p className="text-lg font-extrabold">산업용 배터리 설치 문의</p><p className="mt-1 text-sm text-white/70">설비 종류, 위치, 증상만 알려주셔도 상담을 시작할 수 있습니다.</p>
         <div className="mt-5 flex flex-wrap gap-3"><Btn href={`tel:${SITE.phone}`} variant="light"><Phone size={15} />{SITE.phone}</Btn><Btn href="/services/industrial-battery" variant="ghost">서비스 보기</Btn></div></section>
       <nav className="mt-10 grid gap-4 sm:grid-cols-2">
