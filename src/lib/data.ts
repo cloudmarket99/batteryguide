@@ -2,14 +2,20 @@ import galleryJson from "@/data/gallery.json";
 import infoJson from "@/data/info.json";
 import imagesJson from "@/data/images.json";
 
+export type GalleryStory = { h: string; p: string; list?: string[] };
+export type GalleryFaq = { q: string; a: string };
 export type GalleryItem = {
   slug: string; category: string; date: string; title: string; summary: string;
   work: string; battery: string; steps: string; img: string;
+  images?: string[]; site?: string; brand?: string; model?: string; facility?: string;
+  tldr?: string[]; story?: GalleryStory[]; checklist?: string[]; faq?: GalleryFaq[];
+  tags?: string[]; cta?: string; source_url?: string; source_title?: string;
 };
 export type InfoSection = { h: string; p: string };
 export type InfoItem = {
   slug: string; category: string; read: string; title: string; summary: string;
   lead: string; sections: InfoSection[]; checklist: string[]; points: string[]; image: string;
+  keywords?: string[];
 };
 
 export const gallery = galleryJson as GalleryItem[];
@@ -40,11 +46,13 @@ export function galleryIndex(slug: string) {
   return Math.max(0, gallery.findIndex((g) => g.slug === slug));
 }
 export function galleryImage(slug: string) {
+  const g = gallery.find((x) => x.slug === slug);
+  if (g?.img) return g.img;
   return proImage(galleryIndex(slug));
 }
 
-/** "OO 현장 산업용 배터리 교체 사례 9 (ITX200_20EA) | UPS ..." → short label + model */
+/** "OO 현장 산업용 배터리 교체 사례 9 (ITX200_20EA) | UPS ..." → short label + model (legacy titles) */
 export function galleryShort(g: GalleryItem) {
   const m = g.title.match(/사례\s*(\d+)\s*(?:\(([^)]*)\))?/);
-  return { no: m?.[1] ?? "", model: m?.[2] ?? "" };
+  return { no: m?.[1] ?? "", model: g.model || m?.[2] || g.battery || "" };
 }

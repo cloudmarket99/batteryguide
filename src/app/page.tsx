@@ -163,7 +163,7 @@ export default function Home() {
                 <Link key={g.slug} href={`/install-gallery/${g.slug}`} className="group">
                   <div className="relative aspect-[4/5] overflow-hidden rounded-2xl ring-1 ring-white/20">
                     <Image src={galleryImage(g.slug)} alt={g.title} fill sizes="260px" className="object-cover transition group-hover:scale-105" />
-                    <span className="absolute left-3 top-3 rounded-full bg-gradient-to-br from-[#e5322d] to-[#7a4fe0] px-2.5 py-1 text-[11px] font-bold">설치 사례 {galleryShort(g).no}</span>
+                    <span className="absolute left-3 top-3 rounded-full bg-gradient-to-br from-[#e5322d] to-[#7a4fe0] px-2.5 py-1 text-[11px] font-bold">{g.category || "설치 사례"}</span>
                     <span className="absolute inset-x-3 bottom-3 line-clamp-2 text-[13px] font-bold drop-shadow">{galleryShort(g).model || "산업용 배터리 교체"}</span>
                   </div>
                 </Link>
