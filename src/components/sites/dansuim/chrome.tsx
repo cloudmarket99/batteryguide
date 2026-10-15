@@ -1,5 +1,4 @@
 import Link from "next/link";
-import Image from "next/image";
 import { Phone, Search } from "lucide-react";
 import { SITE, NAV } from "@/lib/site";
 import { MobileMenu } from "./mobile-menu";
@@ -25,7 +24,7 @@ export function Header() {
     <header className="sticky top-0 z-40 border-b border-line bg-white/95 backdrop-blur">
       <div className="container-dna relative flex h-[72px] items-center justify-between">
         <Link href="/" className="flex items-center gap-2" aria-label="밧데리몬스터MAX 홈">
-          <Image src={SITE.logo} alt="밧데리몬스터MAX" width={40} height={40} className="size-10 rounded-lg object-contain" priority />
+          <span aria-hidden className="grid size-10 place-items-center rounded-lg bg-brand text-lg font-black text-white">BM</span>
           <span className="text-xl font-extrabold tracking-tight">밧데리몬스터MAX <span className="text-[10px] font-bold tracking-[0.2em] text-ink-soft">BATTERY MONSTER MAX</span></span>
         </Link>
         <nav className="hidden items-center gap-1 lg:flex" aria-label="주 메뉴">
